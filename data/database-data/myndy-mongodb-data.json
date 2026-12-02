@@ -1,0 +1,5814 @@
+[
+  {
+    "_id": {
+      "$oid": "68921d5b8a4217c8eb3453cd"
+    },
+    "currency": "usd",
+    "status": "completed",
+    "userId": {
+      "$oid": "685c8aae911b7f7acc1ea681"
+    },
+    "stripeSessionId": "cs_test_a1qmgVFSMbvsRTG3mIhWVAAT0l9gVxatMzGCdImfWQmyyX0iLvnyXKIrym",
+    "amount": 299.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user1@gmail.com",
+      "customerName": "user1",
+      "sessionData": {
+        "id": "cs_test_a1qmgVFSMbvsRTG3mIhWVAAT0l9gVxatMzGCdImfWQmyyX0iLvnyXKIrym",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 29999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754406235,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoPDcBdgzpEboO",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user1@gmail.com",
+          "name": "user1",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754492634,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "userId": "685c8aae911b7f7acc1ea681",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsmPmRsMb3quBMv1z7uwYbu",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T15:03:55.187Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T15:04:36.247Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T15:04:36.246Z"
+    },
+    "stripePaymentIntentId": "pi_3RsmPmRsMb3quBMv1z7uwYbu"
+  },
+  {
+    "_id": {
+      "$oid": "689221b68a4217c8eb3453ee"
+    },
+    "currency": "usd",
+    "status": "completed",
+    "userId": {
+      "$oid": "685c8a98911b7f7acc1ea67c"
+    },
+    "stripeSessionId": "cs_test_a1V38xo37ZZpIEx0IzMEA90aMr5hONJRY0NRIiKsBmKHeuJfcL63ekdqMF",
+    "amount": 299.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user0@gmail.com",
+      "customerName": "user0",
+      "sessionData": {
+        "id": "cs_test_a1V38xo37ZZpIEx0IzMEA90aMr5hONJRY0NRIiKsBmKHeuJfcL63ekdqMF",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 29999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754407350,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoPWqLNKN6uypW",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user0@gmail.com",
+          "name": "user0",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754493749,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "685c8a98911b7f7acc1ea67c",
+          "planDuration": "30",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsmhiRsMb3quBMv0pItyh6f",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T15:22:30.402Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T15:23:08.538Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T15:23:08.536Z"
+    },
+    "stripePaymentIntentId": "pi_3RsmhiRsMb3quBMv0pItyh6f"
+  },
+  {
+    "_id": {
+      "$oid": "68925e6e377188f694bb14d1"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_b13VbBTitPaEkU7QwveZPsBxqpYEN4M6v4ZzDqzLSdSlioH5NGAFZptsF7",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68925e6e377188f694bb14d2"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68925e6e377188f694bb14d3"
+        },
+        "type": "addon",
+        "name": "Phone Number Integration",
+        "key": "phone_integration",
+        "price": 199
+      }
+    ],
+    "subtotal": 498.99,
+    "finalAmount": 448.99,
+    "couponCode": "WELCOME50",
+    "amount": 448.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-05T19:41:34.045Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T19:41:34.045Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68925f7e377188f694bb14e1"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1YpR3G95qUrFjTul90ujzoVTHorlaWQSpn2eatpOKn50fkCKyKT4QdNLL",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68925f7e377188f694bb14e2"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      }
+    ],
+    "subtotal": 299.99,
+    "finalAmount": 249.99,
+    "couponCode": "WELCOME50",
+    "amount": 249.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1YpR3G95qUrFjTul90ujzoVTHorlaWQSpn2eatpOKn50fkCKyKT4QdNLL",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 24999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754423166,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754423165651",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754509566,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "688aa117e68d61f0b992aa2a",
+          "addonKeys": "[]",
+          "subtotal": "299.99",
+          "planDuration": "30",
+          "couponCode": "WELCOME50",
+          "finalAmount": "249.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsqovRsMb3quBMv0WsWAGTy",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T19:46:06.792Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T19:46:51.348Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T19:46:51.345Z"
+    },
+    "stripePaymentIntentId": "pi_3RsqovRsMb3quBMv0WsWAGTy"
+  },
+  {
+    "_id": {
+      "$oid": "689261a4377188f694bb1507"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_b1bXzJG2TwF7qaN4biEobyjguyEWJ7eTjjgfARst8SpoDMYtEVyUrzH6sS",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689261a4377188f694bb1508"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689261a4377188f694bb1509"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 1098.99,
+    "finalAmount": 1048.99,
+    "couponCode": "WELCOME50",
+    "amount": 1048.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_b1bXzJG2TwF7qaN4biEobyjguyEWJ7eTjjgfARst8SpoDMYtEVyUrzH6sS",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 109899,
+        "amount_total": 104899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754423716,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754423715602",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754510116,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "addonKeys": "[\"priority_support\"]",
+          "userId": "688aa117e68d61f0b992aa2a",
+          "subtotal": "1098.99",
+          "couponCode": "WELCOME50",
+          "finalAmount": "1048.99",
+          "discountAmount": "50",
+          "productName": "Enterprise Plan",
+          "planKey": "enterprise"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsqyMRsMb3quBMv13hULQXw",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T19:55:16.697Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T19:56:36.915Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T19:56:36.913Z"
+    },
+    "stripePaymentIntentId": "pi_3RsqyMRsMb3quBMv13hULQXw"
+  },
+  {
+    "_id": {
+      "$oid": "6892631c71bf82fc1e74fd81"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1rcwo9SHNtiQ7IhmD0SNgTXGWqMAo8Sa5NPo0pVwa3YOM6tlEWlWXZ1YR",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6892631c71bf82fc1e74fd82"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      }
+    ],
+    "subtotal": 299.99,
+    "finalAmount": 249.99,
+    "couponCode": "WELCOME50",
+    "amount": 249.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1rcwo9SHNtiQ7IhmD0SNgTXGWqMAo8Sa5NPo0pVwa3YOM6tlEWlWXZ1YR",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 24999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754424092,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754424091311",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754510492,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "addonKeys": "[]",
+          "userId": "688aa117e68d61f0b992aa2a",
+          "subtotal": "299.99",
+          "planDuration": "30",
+          "couponCode": "WELCOME50",
+          "finalAmount": "249.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rsr3lRsMb3quBMv0oMCSHiq",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T20:01:32.513Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T20:02:11.267Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T20:02:11.265Z"
+    },
+    "stripePaymentIntentId": "pi_3Rsr3lRsMb3quBMv0oMCSHiq"
+  },
+  {
+    "_id": {
+      "$oid": "68926b99463b9777031f0a5a"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1iV7b7m8XE459vHSbyDx4TUqmkwlgWpqrUjsqomADDvG1eE5ZgIwk4qHZ",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68926b99463b9777031f0a5b"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      }
+    ],
+    "subtotal": 299.99,
+    "finalAmount": 299.99,
+    "amount": 299.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1iV7b7m8XE459vHSbyDx4TUqmkwlgWpqrUjsqomADDvG1eE5ZgIwk4qHZ",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 29999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754426265,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754512665,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "addonKeys": "[]",
+          "userId": "688aa117e68d61f0b992aa2a",
+          "planDuration": "30",
+          "subtotal": "299.99",
+          "couponCode": "",
+          "finalAmount": "299.99",
+          "discountAmount": "0",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rsrd7RsMb3quBMv0N2UgjUD",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T20:37:45.487Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T21:38:19.961Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T21:38:19.960Z"
+    },
+    "stripePaymentIntentId": "pi_3Rsrd7RsMb3quBMv0N2UgjUD"
+  },
+  {
+    "_id": {
+      "$oid": "68926c2d865b8b8e44fc0278"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1DNl8YULVZOIBlXVd3VYp2ztn2jYxBjNKBiP3sYFQsZBA4ph0cWsu8PGS",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68926c2d865b8b8e44fc0279"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      }
+    ],
+    "subtotal": 99.99,
+    "finalAmount": 99.99,
+    "amount": 99.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1DNl8YULVZOIBlXVd3VYp2ztn2jYxBjNKBiP3sYFQsZBA4ph0cWsu8PGS",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 9999,
+        "amount_total": 9999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754426413,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754512813,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "688aa117e68d61f0b992aa2a",
+          "subtotal": "99.99",
+          "planDuration": "30",
+          "addonKeys": "[]",
+          "couponCode": "",
+          "finalAmount": "99.99",
+          "discountAmount": "0",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsrfkRsMb3quBMv1bSs2bqF",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T20:40:13.266Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T20:41:26.561Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T20:41:26.559Z"
+    },
+    "stripePaymentIntentId": "pi_3RsrfkRsMb3quBMv1bSs2bqF"
+  },
+  {
+    "_id": {
+      "$oid": "68926cda57a1adc98b50cd5c"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1QsbLR63w60MDXjtx27uGXYXeRuPEOCtMkvBJqZM3poldkmConSbOPpKy",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68926cda57a1adc98b50cd5d"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      }
+    ],
+    "subtotal": 299.99,
+    "finalAmount": 249.99,
+    "couponCode": "WELCOME50",
+    "amount": 249.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1QsbLR63w60MDXjtx27uGXYXeRuPEOCtMkvBJqZM3poldkmConSbOPpKy",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29999,
+        "amount_total": 24999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754426586,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754426585673",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754512985,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "299.99",
+          "addonKeys": "[]",
+          "planDuration": "30",
+          "userId": "688aa117e68d61f0b992aa2a",
+          "couponCode": "WELCOME50",
+          "finalAmount": "249.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RsrhpRsMb3quBMv0TSQVLCa",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-05T20:43:06.166Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T20:43:35.517Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-05T20:43:35.516Z"
+    },
+    "stripePaymentIntentId": "pi_3RsrhpRsMb3quBMv0TSQVLCa"
+  },
+  {
+    "_id": {
+      "$oid": "689364fd57a1adc98b50d183"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "68791316f5934fcd3a5a9317"
+    },
+    "stripeSessionId": "cs_test_b1QipL5iLSs5JOrQnX2WT8dr1yE3v3TAP57PeU2ckcW1BbofEyiRmJydae",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689364fd57a1adc98b50d184"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689364fd57a1adc98b50d185"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 398.99,
+    "finalAmount": 348.99,
+    "couponCode": "WELCOME50",
+    "amount": 348.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok7@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1QipL5iLSs5JOrQnX2WT8dr1yE3v3TAP57PeU2ckcW1BbofEyiRmJydae",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 39899,
+        "amount_total": 34899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754490109,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SollApJddBDV4H",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok7@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754490108959",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754576509,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "userId": "68791316f5934fcd3a5a9317",
+          "addonKeys": "[\"priority_support\"]",
+          "subtotal": "398.99",
+          "couponCode": "WELCOME50",
+          "finalAmount": "348.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rt8EvRsMb3quBMv1PgZ18p9",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 4406367,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T14:21:49.442Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T14:22:51.765Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T14:22:51.764Z"
+    },
+    "stripePaymentIntentId": "pi_3Rt8EvRsMb3quBMv1PgZ18p9"
+  },
+  {
+    "_id": {
+      "$oid": "689371f457a1adc98b50d22b"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "687ba245f5934fcd3a5a9516"
+    },
+    "stripeSessionId": "cs_test_b1ZIPR9dMocZrJlzdQGlhsO3EDqVJhCTkmkazACXkJttVqJMBrqQre2T3L",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689371f457a1adc98b50d22c"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689371f457a1adc98b50d22d"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 148.99,
+    "finalAmount": 98.99000000000001,
+    "couponCode": "WELCOME50",
+    "amount": 98.99000000000001,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "chomok10@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1ZIPR9dMocZrJlzdQGlhsO3EDqVJhCTkmkazACXkJttVqJMBrqQre2T3L",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 14899,
+        "amount_total": 9899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754493428,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SomeCIKLJ8CSgC",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok10@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754493427916",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754579828,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "addonKeys": "[\"extra_storage\"]",
+          "userId": "687ba245f5934fcd3a5a9516",
+          "subtotal": "148.99",
+          "couponCode": "WELCOME50",
+          "finalAmount": "98.99000000000001",
+          "discountAmount": "50",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rt963RsMb3quBMv19USgVhs",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T15:17:08.390Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T15:17:46.196Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T15:17:46.195Z"
+    },
+    "stripePaymentIntentId": "pi_3Rt963RsMb3quBMv19USgVhs"
+  },
+  {
+    "_id": {
+      "$oid": "689373ef57a1adc98b50d265"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "687677666f0d3112e07ca899"
+    },
+    "stripeSessionId": "cs_test_b1AkNtG4m4ip5fOPLUB1vngNm11ei1qEwFYgFOU5orWGrEuWdNaT3hUi5i",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689373ef57a1adc98b50d266"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689373ef57a1adc98b50d267"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 398.99,
+    "finalAmount": 348.99,
+    "couponCode": "WELCOME50",
+    "amount": 348.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok5@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1AkNtG4m4ip5fOPLUB1vngNm11ei1qEwFYgFOU5orWGrEuWdNaT3hUi5i",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 39899,
+        "amount_total": 34899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754493935,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SomnZeK8EuFLsW",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok5@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754493935079",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754580335,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "addonKeys": "[\"priority_support\"]",
+          "subtotal": "398.99",
+          "userId": "687677666f0d3112e07ca899",
+          "planDuration": "30",
+          "couponCode": "WELCOME50",
+          "finalAmount": "348.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rt9ENRsMb3quBMv0SrwQx17",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T15:25:35.571Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T15:26:22.138Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T15:26:22.137Z"
+    },
+    "stripePaymentIntentId": "pi_3Rt9ENRsMb3quBMv0SrwQx17"
+  },
+  {
+    "_id": {
+      "$oid": "689374f557a1adc98b50d29d"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "687677bc6f0d3112e07ca8a0"
+    },
+    "stripeSessionId": "cs_test_b1vnCViDpJd6myLqnev1RbSxa1dzbFKZim1pXcqvtXenY3XE1lTd8zv3Wa",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689374f557a1adc98b50d29e"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689374f557a1adc98b50d29f"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 1048.99,
+    "finalAmount": 1048.99,
+    "amount": 1048.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "chomok6@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1vnCViDpJd6myLqnev1RbSxa1dzbFKZim1pXcqvtXenY3XE1lTd8zv3Wa",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 104899,
+        "amount_total": 104899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754494197,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SomrMeubAVzy2g",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok6@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754580597,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "1048.99",
+          "userId": "687677bc6f0d3112e07ca8a0",
+          "addonKeys": "[\"extra_storage\"]",
+          "planDuration": "30",
+          "couponCode": "",
+          "finalAmount": "1048.99",
+          "discountAmount": "0",
+          "productName": "Enterprise Plan",
+          "planKey": "enterprise"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rt9ISRsMb3quBMv0j535Ulb",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T15:29:57.246Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T15:30:34.105Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T15:30:34.104Z"
+    },
+    "stripePaymentIntentId": "pi_3Rt9ISRsMb3quBMv0j535Ulb"
+  },
+  {
+    "_id": {
+      "$oid": "689375da57a1adc98b50d2c8"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "68791f66f5934fcd3a5a936e"
+    },
+    "stripeSessionId": "cs_test_b1wju3a7q9e6pZYN9L7oVCTbJpnAuZ8vcDgoBxKy0jkUOUIs4fjRvlR6Y0",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689375da57a1adc98b50d2c9"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689375da57a1adc98b50d2ca"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 398.99,
+    "finalAmount": 398.99,
+    "amount": 398.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok8@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1wju3a7q9e6pZYN9L7oVCTbJpnAuZ8vcDgoBxKy0jkUOUIs4fjRvlR6Y0",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 39899,
+        "amount_total": 39899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754494426,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SomvfoBKTY32Uc",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok8@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754580826,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "68791f66f5934fcd3a5a936e",
+          "subtotal": "398.99",
+          "planDuration": "30",
+          "addonKeys": "[\"priority_support\"]",
+          "couponCode": "",
+          "finalAmount": "398.99",
+          "discountAmount": "0",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rt9M3RsMb3quBMv0feMN815",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T15:33:46.804Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T15:34:17.097Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T15:34:17.097Z"
+    },
+    "stripePaymentIntentId": "pi_3Rt9M3RsMb3quBMv0feMN815"
+  },
+  {
+    "_id": {
+      "$oid": "6893d5ee57a1adc98b50d6d0"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "688a0ce8068afe975a1f63e0"
+    },
+    "stripeSessionId": "cs_test_b1ymEygQigDfaTDJ5VDU4vUTVD3Y1ITS84iQmo6JsooAWRb6kVDLbzpqeA",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d5ee57a1adc98b50d6d1"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d5ee57a1adc98b50d6d2"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 398.99,
+    "finalAmount": 348.99,
+    "couponCode": "WELCOME50",
+    "amount": 348.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok11@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1ymEygQigDfaTDJ5VDU4vUTVD3Y1ITS84iQmo6JsooAWRb6kVDLbzpqeA",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 39899,
+        "amount_total": 34899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754519022,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SotXjht5B4ldjx",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok11@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754519022409",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754605422,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "398.99",
+          "addonKeys": "[\"priority_support\"]",
+          "planDuration": "30",
+          "userId": "688a0ce8068afe975a1f63e0",
+          "couponCode": "WELCOME50",
+          "finalAmount": "348.99",
+          "discountAmount": "50",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtFkmRsMb3quBMv1Qrri7y0",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T22:23:42.938Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T22:24:15.330Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T22:24:15.329Z"
+    },
+    "stripePaymentIntentId": "pi_3RtFkmRsMb3quBMv1Qrri7y0"
+  },
+  {
+    "_id": {
+      "$oid": "6893d92b57a1adc98b50d708"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "failed",
+    "userId": {
+      "$oid": "688b34b8e68d61f0b992aa9e"
+    },
+    "stripeSessionId": "cs_test_b1ElCZG7WPDcQXH8syvYheKtjDN1K4pc9hafP9AnwuA08kL6YSsxp1fNM1",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d92b57a1adc98b50d709"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d92b57a1adc98b50d70a"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 1098.99,
+    "finalAmount": 1048.99,
+    "couponCode": "WELCOME50",
+    "amount": 1048.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "chomok13@gmail.com",
+      "customerName": "Chomok"
+    },
+    "createdAt": {
+      "$date": "2025-08-06T22:37:31.774Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T22:37:31.566Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6893d99857a1adc98b50d712"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "688b34b8e68d61f0b992aa9e"
+    },
+    "stripeSessionId": "cs_test_b1I60Wn3GV5wJ5FGwWRkYDE6PjQCtYMl0cPVZCrUJ2Op12Sfww3dvvAuW2",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d99857a1adc98b50d713"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6893d99857a1adc98b50d714"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 1048.99,
+    "finalAmount": 1048.99,
+    "amount": 1048.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "chomok13@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1I60Wn3GV5wJ5FGwWRkYDE6PjQCtYMl0cPVZCrUJ2Op12Sfww3dvvAuW2",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 104899,
+        "amount_total": 104899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": null,
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754519960,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SotlWLYewCbwYX",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": null,
+            "country": "BD",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+          },
+          "email": "chomok13@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754606360,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "addonKeys": "[\"extra_storage\"]",
+          "planDuration": "30",
+          "userId": "688b34b8e68d61f0b992aa9e",
+          "subtotal": "1048.99",
+          "couponCode": "",
+          "finalAmount": "1048.99",
+          "discountAmount": "0",
+          "productName": "Enterprise Plan",
+          "planKey": "enterprise"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtG02RsMb3quBMv1ZYaGLfJ",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-06T22:39:20.966Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T22:40:00.274Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-06T22:40:00.273Z"
+    },
+    "stripePaymentIntentId": "pi_3RtG02RsMb3quBMv1ZYaGLfJ"
+  },
+  {
+    "_id": {
+      "$oid": "68950df25293baadc347f813"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1B8cfopzOPd7XgOnKrsEVxy3cuIYRfwNx7uvMDiBfVpv34pgiOFbzcGDM",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68950df25293baadc347f814"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T20:34:58.408Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T20:34:58.408Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895113c5293baadc347f81b"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1bzTnVc0m6XbaJO7jrlLhHwWK82CxgU7zN6ZLG3Z2bh1jdNjT0VwJqN0l",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895113c5293baadc347f81c"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T20:49:00.723Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T20:49:00.723Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "689516c9cb6c54b3dfdac914"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1lNUZ23R45xD89w3eBtSfwfnF8cvsHn28UWTdGjrbga7hBQm1vk8l9eg0",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689516c9cb6c54b3dfdac915"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:12:41.328Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:12:41.328Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951a8ebfbf7bbf7e6eb4b1"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1wZILjFDv7LBRiWhqVIGT4jXaSG8VGimNTMQqAJLK0glpT0r7XdrvGbJH",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951a8ebfbf7bbf7e6eb4b2"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      }
+    ],
+    "subtotal": 99.99,
+    "finalAmount": 99.99,
+    "amount": 99.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:28:46.750Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:28:46.750Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951b17bfbf7bbf7e6eb4b8"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1jHk4fv54GbuZLrTEwuzRvjBWrdlEJ469BFncwTS5Q4mafzpRj1NIQgxc",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951b17bfbf7bbf7e6eb4b9"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:31:03.918Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:31:03.918Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951bc3bfbf7bbf7e6eb4c0"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1irBxP4q3ODFiGvHSLRMJJrbWBN31XfDuBGTPcyNic4UYtMCWfAXJqJEY",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951bc3bfbf7bbf7e6eb4c1"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      }
+    ],
+    "subtotal": 99.99,
+    "finalAmount": 99.99,
+    "amount": 99.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:33:55.546Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:33:55.546Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951c1dbfbf7bbf7e6eb4c9"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1Hgu6p6yuw7Cv8lHEgOzMpvQK9OANopgZZd3Ypo02blnESh3scTZ8WU2Y",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951c1dbfbf7bbf7e6eb4ca"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:35:25.076Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:35:25.076Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951c51bfbf7bbf7e6eb4d0"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a10rd39UPYvnfhDmWKW4N8CmsM24KUO8gYfbFHOCjRD0SePBwqtWCQrbYj",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951c51bfbf7bbf7e6eb4d1"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:36:17.526Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:36:17.526Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951cd0047769c2bc0f99fa"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a106eYO5FsY5AWlMFW1QwaDaqrMalmDnKKOH71WXj8DadIC8YR00m2j96q",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951cd0047769c2bc0f99fb"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:38:24.657Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:38:24.657Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68951d0a390634c32effeccb"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a15Mp1w6UJeKM3lGwNyKwtmSRnE1X3ZzN14C3DZf3l8nNliOWJ5q9h7Zk1",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68951d0a390634c32effeccc"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T21:39:22.065Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T21:39:22.065Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "689527b44869d3df9155fd87"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a13j2gKj18wQiqoEetV69D52cEVu5dnItTRPtMFmpbSsNurB4MIGBvMmkJ",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689527b44869d3df9155fd88"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T22:24:52.057Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T22:24:52.057Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "689527c24869d3df9155fd8e"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1ZZKVOozXTsh37DseByRPEPNAeSpB2hPxkDfG6yBXX95PV2xliVJFfFn5",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "689527c24869d3df9155fd8f"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T22:25:06.263Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T22:25:06.263Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68952c6e4869d3df9155fd95"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1pRztaWgNhUfPk5Y0lbGhG1eztuQp58edaBOki0v3LK7OZFP6L86NzSCl",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68952c6e4869d3df9155fd96"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T22:45:02.603Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T22:45:02.603Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d01c839fac27a3264c1d"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1x7GGuwm4SGG6RCJZxFSCh9wzZqC3OK8hxhMHsig6XRvqgDIw31LfC7Ja",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d01c839fac27a3264c1e"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:23:24.731Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:23:24.731Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d073839fac27a3264c24"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1sSP8Ur4andSFBj5DMlhcJqab8e1P8jsWRpfWFZVjNHhpx5VGKdbwMjJy",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d073839fac27a3264c25"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:24:51.622Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:24:51.622Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d092839fac27a3264c2c"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1SertrvcnWD7lNPZ8SG3q4BUAsCAc5RxI8A46Q2WAh4podzE2j03RPiS9",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d092839fac27a3264c2d"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:25:22.114Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:25:22.114Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d20c839fac27a3264c34"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1jFNWgQHugwwNx79otVDmncyEiqiGWMhCVfOhRSdKkWhl4YCwT0gC874B",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d20c839fac27a3264c35"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:31:40.969Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:31:40.969Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d2ac563fbe28d0f70a54"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1OZvszlSBYiTStqVZHKTj3Dc9qllWyqN0Q6yzLCAF6kF4eL9csZPjfOMr",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d2ac563fbe28d0f70a55"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:34:20.650Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:34:20.650Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d2fb563fbe28d0f70a5b"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a18O4oamJhsRopK3nFSYuk38laL8ujMIB8R5cPCg3M7fc3OU5is4pPcHSW",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d2fb563fbe28d0f70a5c"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:35:39.443Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:35:39.443Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d404563fbe28d0f70a63"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1hAWCp0Ez3Bh3lJCaN1ZLkhpCWwupGJ2oEK053vHIC7b8wV4BnIu1skLR",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d404563fbe28d0f70a64"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:40:04.006Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:40:04.006Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d5f7563fbe28d0f70a74"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1ptBLqvH1KVl6jHrgH1YX7j42eoQ65waePwHjMJAO4aBOFMAGKuwjHRF1",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d5f7563fbe28d0f70a75"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:48:23.575Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:48:23.575Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d613563fbe28d0f70a7b"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1KnASTuubyVap6JZwY56WMRgqPyiBAjvcJAG83mLZUWDgZuip1dhwqfj7",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d613563fbe28d0f70a7c"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:48:51.800Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:48:51.800Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895d624563fbe28d0f70a82"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1wfmIAwz4pnFZmLWNMyzBLhM5fPF7NpYny2OxHvJSL8vGnu10rTrXPJdC",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895d624563fbe28d0f70a83"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T10:49:08.304Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T10:49:08.304Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895ebe7ee04e6434fec7105"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "pending",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1Pemxh3KBNCrJkUPHcmVGU48P8hoS2AeatClHd963VnbTcbzrKLfcsMMZ",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895ebe7ee04e6434fec7106"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T12:21:59.676Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T12:21:59.676Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6895f924766084ae133322ec"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "6876649b6f0d3112e07ca877"
+    },
+    "stripeSessionId": "cs_test_b1nmxvF4Oalruw6NtSRcTOUgzoXEciSpE8lS4mSos1YTX6cQLRKKlQBCpk",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895f924766084ae133322ed"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895f924766084ae133322ee"
+        },
+        "type": "addon",
+        "name": "Priority Support",
+        "key": "priority_support",
+        "price": 99
+      }
+    ],
+    "subtotal": 198.99,
+    "finalAmount": 148.99,
+    "couponCode": "WELCOME50",
+    "amount": 148.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "chomok3@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1nmxvF4Oalruw6NtSRcTOUgzoXEciSpE8lS4mSos1YTX6cQLRKKlQBCpk",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 19899,
+        "amount_total": 14899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754659108,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpVCDBHyBKkpJn",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "Bogura",
+            "country": "BD",
+            "line1": "Bogura",
+            "line2": "Sherpur",
+            "postal_code": "5840",
+            "state": null
+          },
+          "email": "chomok3@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754659107627",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754745507,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "addonKeys": "[\"priority_support\"]",
+          "subtotal": "198.99",
+          "userId": "6876649b6f0d3112e07ca877",
+          "planDuration": "30",
+          "couponCode": "WELCOME50",
+          "finalAmount": "148.99",
+          "discountAmount": "50",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtqCiRsMb3quBMv0mOO7cCk",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T13:18:28.093Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T13:19:30.301Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T13:19:30.299Z"
+    },
+    "stripePaymentIntentId": "pi_3RtqCiRsMb3quBMv0mOO7cCk"
+  },
+  {
+    "_id": {
+      "$oid": "6895fbaf766084ae13332335"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "688aa117e68d61f0b992aa2a"
+    },
+    "stripeSessionId": "cs_test_a1HR3C8X5OcoGjxJBI8yjpaADYzGf583j7u3XIrU4dajMHpzaJYcAwTFlW",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6895fbaf766084ae13332336"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      }
+    ],
+    "subtotal": 999.99,
+    "finalAmount": 999.99,
+    "amount": 999.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "user86@gmail.com",
+      "customerName": "user86",
+      "sessionData": {
+        "id": "cs_test_a1HR3C8X5OcoGjxJBI8yjpaADYzGf583j7u3XIrU4dajMHpzaJYcAwTFlW",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 99999,
+        "amount_total": 99999,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754659759,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoThqA2wdNlTsH",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "Dhaka",
+            "country": "BD",
+            "line1": "Basundhara R/A",
+            "line2": null,
+            "postal_code": "1229",
+            "state": null
+          },
+          "email": "user86@gmail.com",
+          "name": "user86",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754746159,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "999.99",
+          "planDuration": "30",
+          "addonKeys": "[]",
+          "userId": "688aa117e68d61f0b992aa2a",
+          "couponCode": "",
+          "finalAmount": "999.99",
+          "discountAmount": "0",
+          "productName": "Enterprise Plan",
+          "planKey": "enterprise"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtqN8RsMb3quBMv11bkBC1Q",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T13:29:19.926Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T13:30:15.986Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T13:30:15.985Z"
+    },
+    "stripePaymentIntentId": "pi_3RtqN8RsMb3quBMv11bkBC1Q"
+  },
+  {
+    "_id": {
+      "$oid": "6896054f766084ae13332404"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "687677666f0d3112e07ca899"
+    },
+    "stripeSessionId": "cs_test_b15NihU1EMJb39VHefcukw0vjijxGR5HXlB2heTp5btXEMPLn6FupkqxDq",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896054f766084ae13332405"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896054f766084ae13332406"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 348.99,
+    "finalAmount": 348.99,
+    "amount": 348.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok5@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b15NihU1EMJb39VHefcukw0vjijxGR5HXlB2heTp5btXEMPLn6FupkqxDq",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 34899,
+        "amount_total": 34899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754662223,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SomnZeK8EuFLsW",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asd",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "asdf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "chomok5@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754748623,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "348.99",
+          "planDuration": "30",
+          "userId": "687677666f0d3112e07ca899",
+          "addonKeys": "[\"extra_storage\"]",
+          "couponCode": "",
+          "finalAmount": "348.99",
+          "discountAmount": "0",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rtr0IRsMb3quBMv1WGwM9p5",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 4397494,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T14:10:23.410Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T14:10:44.354Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T14:10:44.353Z"
+    },
+    "stripePaymentIntentId": "pi_3Rtr0IRsMb3quBMv1WGwM9p5"
+  },
+  {
+    "_id": {
+      "$oid": "68960d63766084ae133324bd"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "6864c072ae5a82eb0b857b5c"
+    },
+    "stripeSessionId": "cs_test_b1gMml0pYOPNp7dvpvHXZNsmanKBT6EtZYTkW4L08qyb52DgGdnrgk3rXY",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68960d63766084ae133324be"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68960d63766084ae133324bf"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 348.99,
+    "finalAmount": 348.99,
+    "amount": 348.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "hasan@gmail.com",
+      "customerName": "Hasan",
+      "sessionData": {
+        "id": "cs_test_b1gMml0pYOPNp7dvpvHXZNsmanKBT6EtZYTkW4L08qyb52DgGdnrgk3rXY",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 34899,
+        "amount_total": 34899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754664291,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpWaG76eMgFZlM",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asdf",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "adsf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "hasan@gmail.com",
+          "name": "Hasan",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754750690,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "6864c072ae5a82eb0b857b5c",
+          "planDuration": "30",
+          "addonKeys": "[\"extra_storage\"]",
+          "subtotal": "348.99",
+          "couponCode": "",
+          "finalAmount": "348.99",
+          "discountAmount": "0",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtrXcRsMb3quBMv0nf8kfDJ",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 4397494,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T14:44:51.245Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T14:45:13.136Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T14:45:13.136Z"
+    },
+    "stripePaymentIntentId": "pi_3RtrXcRsMb3quBMv0nf8kfDJ"
+  },
+  {
+    "_id": {
+      "$oid": "6896115f766084ae13332542"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "6864c072ae5a82eb0b857b5c"
+    },
+    "stripeSessionId": "cs_test_b12owrONNucTMU3JYpXMisisoaIfwkKdNqsaCChKk4v4J8VIJFegGNGeNT",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896115f766084ae13332543"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896115f766084ae13332544"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 148.99,
+    "finalAmount": 98.99000000000001,
+    "couponCode": "WELCOME50",
+    "amount": 98.99000000000001,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "hasan@gmail.com",
+      "customerName": "Hasan",
+      "sessionData": {
+        "id": "cs_test_b12owrONNucTMU3JYpXMisisoaIfwkKdNqsaCChKk4v4J8VIJFegGNGeNT",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 14899,
+        "amount_total": 9899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754665311,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpWaG76eMgFZlM",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asdf",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "adsf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "hasan@gmail.com",
+          "name": "Hasan",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754665311257",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754751711,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "addonKeys": "[\"extra_storage\"]",
+          "userId": "6864c072ae5a82eb0b857b5c",
+          "subtotal": "148.99",
+          "couponCode": "WELCOME50",
+          "finalAmount": "98.99000000000001",
+          "discountAmount": "50",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3Rtro4RsMb3quBMv0ZENHorD",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 1250343,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:01:51.762Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:02:10.506Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T15:02:10.505Z"
+    },
+    "stripePaymentIntentId": "pi_3Rtro4RsMb3quBMv0ZENHorD"
+  },
+  {
+    "_id": {
+      "$oid": "6896128d766084ae133325a9"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "687510826f0d3112e07ca6f1"
+    },
+    "stripeSessionId": "cs_test_b1g9RBIDjb2sLGA5Z3VHKUuh4TWYhc05DUxk2RQV0VdlC3pbIdWrHuksUk",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896128d766084ae133325aa"
+        },
+        "type": "plan",
+        "name": "Professional Plan",
+        "key": "professional",
+        "price": 299.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "6896128d766084ae133325ab"
+        },
+        "type": "addon",
+        "name": "Phone Number Integration",
+        "key": "phone_integration",
+        "price": 199
+      }
+    ],
+    "subtotal": 498.99,
+    "finalAmount": 498.99,
+    "amount": 498.99,
+    "productName": "Professional Plan",
+    "plan": "professional",
+    "metadata": {
+      "customerEmail": "chomok2@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1g9RBIDjb2sLGA5Z3VHKUuh4TWYhc05DUxk2RQV0VdlC3pbIdWrHuksUk",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 49899,
+        "amount_total": 49899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754665613,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpWwpGNt9OKNFm",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asdf",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "asdf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "chomok2@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754752013,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "subtotal": "498.99",
+          "addonKeys": "[\"phone_integration\"]",
+          "userId": "687510826f0d3112e07ca6f1",
+          "planDuration": "30",
+          "couponCode": "",
+          "finalAmount": "498.99",
+          "discountAmount": "0",
+          "productName": "Professional Plan",
+          "planKey": "professional"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtrszRsMb3quBMv1qxuooQf",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:06:53.250Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:07:15.086Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T15:07:15.085Z"
+    },
+    "stripePaymentIntentId": "pi_3RtrszRsMb3quBMv1qxuooQf"
+  },
+  {
+    "_id": {
+      "$oid": "68961962766084ae1333268a"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "687510826f0d3112e07ca6f1"
+    },
+    "stripeSessionId": "cs_test_b1uNy04lUQtpYR5Je2hD6OCulxTXVgY4rOiAwQycoSS8ZEG99bMXB1JPJd",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961962766084ae1333268b"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961962766084ae1333268c"
+        },
+        "type": "addon",
+        "name": "Extra Storage (100GB)",
+        "key": "extra_storage",
+        "price": 49
+      }
+    ],
+    "subtotal": 148.99,
+    "finalAmount": 98.99000000000001,
+    "couponCode": "WELCOME50",
+    "amount": 98.99000000000001,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "chomok2@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1uNy04lUQtpYR5Je2hD6OCulxTXVgY4rOiAwQycoSS8ZEG99bMXB1JPJd",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 14899,
+        "amount_total": 9899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "http://localhost:3000/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754667362,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpWwpGNt9OKNFm",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asdf",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "asdf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "chomok2@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754667361445",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754753761,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "userId": "687510826f0d3112e07ca6f1",
+          "addonKeys": "[\"extra_storage\"]",
+          "subtotal": "148.99",
+          "couponCode": "WELCOME50",
+          "finalAmount": "98.99000000000001",
+          "discountAmount": "50",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtsLDRsMb3quBMv0wdu5Kvm",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 1250343,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:36:02.131Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:36:25.969Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T15:36:25.968Z"
+    },
+    "stripePaymentIntentId": "pi_3RtsLDRsMb3quBMv0wdu5Kvm"
+  },
+  {
+    "_id": {
+      "$oid": "68961ac31acfb9371dec33be"
+    },
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "687510826f0d3112e07ca6f1"
+    },
+    "stripeSessionId": "cs_test_b1F36DYfgWTXhRs2O6uR1wsRFRA1EsU3h09KYrATyEXcVwrTMCRjf3RSA0",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961ac31acfb9371dec33bf"
+        },
+        "type": "plan",
+        "name": "Enterprise Plan",
+        "key": "enterprise",
+        "price": 999.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961ac31acfb9371dec33c0"
+        },
+        "type": "addon",
+        "name": "Phone Number Integration",
+        "key": "phone_integration",
+        "price": 199
+      }
+    ],
+    "subtotal": 1198.99,
+    "finalAmount": 1198.99,
+    "amount": 1198.99,
+    "productName": "Enterprise Plan",
+    "plan": "enterprise",
+    "metadata": {
+      "customerEmail": "chomok2@gmail.com",
+      "customerName": "Chomok",
+      "sessionData": {
+        "id": "cs_test_b1F36DYfgWTXhRs2O6uR1wsRFRA1EsU3h09KYrATyEXcVwrTMCRjf3RSA0",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 119899,
+        "amount_total": 119899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "https://myndy.ai/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754667714,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SpWwpGNt9OKNFm",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "asdf",
+            "country": "BD",
+            "line1": "asdf",
+            "line2": "asdf",
+            "postal_code": "asdf",
+            "state": null
+          },
+          "email": "chomok2@gmail.com",
+          "name": "Chomok",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [],
+        "expires_at": 1754754114,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "userId": "687510826f0d3112e07ca6f1",
+          "planDuration": "30",
+          "addonKeys": "[\"phone_integration\"]",
+          "subtotal": "1198.99",
+          "couponCode": "",
+          "finalAmount": "1198.99",
+          "discountAmount": "0",
+          "productName": "Enterprise Plan",
+          "planKey": "enterprise"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtsQqRsMb3quBMv0DD5eR7w",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 15108032,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "https://myndy.ai/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 0,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:41:55.054Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:42:14.979Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T15:42:14.978Z"
+    },
+    "stripePaymentIntentId": "pi_3RtsQqRsMb3quBMv0DD5eR7w"
+  },
+  {
+    "_id": {
+      "$oid": "68961b8e1acfb9371dec33f6"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "completed",
+    "userId": {
+      "$oid": "685c8a98911b7f7acc1ea67c"
+    },
+    "stripeSessionId": "cs_test_b1YWgZaLQJWall8TzrsElXTNcVE2mBZ30BtC9BHIKDqD3cmvm8aIcyLpeq",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961b8e1acfb9371dec33f7"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961b8e1acfb9371dec33f8"
+        },
+        "type": "addon",
+        "name": "Phone Number Integration",
+        "key": "phone_integration",
+        "price": 199
+      }
+    ],
+    "subtotal": 298.99,
+    "finalAmount": 248.99,
+    "couponCode": "WELCOME50",
+    "amount": 248.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user0@gmail.com",
+      "customerName": "user0",
+      "sessionData": {
+        "id": "cs_test_b1YWgZaLQJWall8TzrsElXTNcVE2mBZ30BtC9BHIKDqD3cmvm8aIcyLpeq",
+        "object": "checkout.session",
+        "adaptive_pricing": {
+          "enabled": true
+        },
+        "after_expiration": null,
+        "allow_promotion_codes": null,
+        "amount_subtotal": 29899,
+        "amount_total": 24899,
+        "automatic_tax": {
+          "enabled": false,
+          "liability": null,
+          "provider": null,
+          "status": null
+        },
+        "billing_address_collection": "required",
+        "cancel_url": "https://myndy.ai/pricing?cancelled=true",
+        "client_reference_id": null,
+        "client_secret": null,
+        "collected_information": {
+          "shipping_details": null
+        },
+        "consent": null,
+        "consent_collection": null,
+        "created": 1754667918,
+        "currency": "usd",
+        "currency_conversion": null,
+        "custom_fields": [],
+        "custom_text": {
+          "after_submit": null,
+          "shipping_address": null,
+          "submit": null,
+          "terms_of_service_acceptance": null
+        },
+        "customer": "cus_SoPWqLNKN6uypW",
+        "customer_creation": null,
+        "customer_details": {
+          "address": {
+            "city": "Dhaka",
+            "country": "BD",
+            "line1": "Basundhara R/A",
+            "line2": null,
+            "postal_code": "1229",
+            "state": null
+          },
+          "email": "user0@gmail.com",
+          "name": "user0",
+          "phone": null,
+          "tax_exempt": "none",
+          "tax_ids": []
+        },
+        "customer_email": null,
+        "discounts": [
+          {
+            "coupon": "coupon_welcome50_1754667918248",
+            "promotion_code": null
+          }
+        ],
+        "expires_at": 1754754318,
+        "invoice": null,
+        "invoice_creation": {
+          "enabled": false,
+          "invoice_data": {
+            "account_tax_ids": null,
+            "custom_fields": null,
+            "description": null,
+            "footer": null,
+            "issuer": null,
+            "metadata": {},
+            "rendering_options": null
+          }
+        },
+        "livemode": false,
+        "locale": null,
+        "metadata": {
+          "planDuration": "30",
+          "subtotal": "298.99",
+          "userId": "685c8a98911b7f7acc1ea67c",
+          "addonKeys": "[\"phone_integration\"]",
+          "couponCode": "WELCOME50",
+          "finalAmount": "248.99",
+          "discountAmount": "50",
+          "productName": "Starter Plan",
+          "planKey": "starter"
+        },
+        "mode": "payment",
+        "origin_context": null,
+        "payment_intent": "pi_3RtsUMRsMb3quBMv1ulmPrHD",
+        "payment_link": null,
+        "payment_method_collection": "if_required",
+        "payment_method_configuration_details": null,
+        "payment_method_options": {
+          "card": {
+            "request_three_d_secure": "automatic"
+          }
+        },
+        "payment_method_types": ["card"],
+        "payment_status": "paid",
+        "permissions": null,
+        "phone_number_collection": {
+          "enabled": false
+        },
+        "presentment_details": {
+          "presentment_amount": 3137431,
+          "presentment_currency": "bdt"
+        },
+        "recovered_from": null,
+        "saved_payment_method_options": {
+          "allow_redisplay_filters": ["always"],
+          "payment_method_remove": "disabled",
+          "payment_method_save": null
+        },
+        "setup_intent": null,
+        "shipping_address_collection": null,
+        "shipping_cost": null,
+        "shipping_options": [],
+        "status": "complete",
+        "submit_type": null,
+        "subscription": null,
+        "success_url": "https://myndy.ai/success?session_id={CHECKOUT_SESSION_ID}",
+        "total_details": {
+          "amount_discount": 5000,
+          "amount_shipping": 0,
+          "amount_tax": 0
+        },
+        "ui_mode": "hosted",
+        "url": null,
+        "wallet_options": null
+      }
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:45:18.783Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:45:52.574Z"
+    },
+    "__v": 0,
+    "paymentDate": {
+      "$date": "2025-08-08T15:45:52.574Z"
+    },
+    "stripePaymentIntentId": "pi_3RtsUMRsMb3quBMv1ulmPrHD"
+  },
+  {
+    "_id": {
+      "$oid": "68961d631acfb9371dec3434"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "pending",
+    "userId": {
+      "$oid": "685c8a98911b7f7acc1ea67c"
+    },
+    "stripeSessionId": "cs_test_a1oPsPM2by3IXJAoxEYCfuXNoPKrwoKdDgo69scfpVHc4KMim7a6BwvN5G",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961d631acfb9371dec3435"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      }
+    ],
+    "subtotal": 99.99,
+    "finalAmount": 49.989999999999995,
+    "couponCode": "WELCOME50",
+    "amount": 49.989999999999995,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user0@gmail.com",
+      "customerName": "user0"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:53:07.783Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:53:07.783Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68961de61acfb9371dec3462"
+    },
+    "discountAmount": 50,
+    "currency": "usd",
+    "couponDiscount": 50,
+    "status": "pending",
+    "userId": {
+      "$oid": "685c8a98911b7f7acc1ea67c"
+    },
+    "stripeSessionId": "cs_test_b1W7WoauUoJWmrinjrwUgZBLS14vFDXmrRL33G1AgtJ6bHwLJ2bQggQgJX",
+    "items": [
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961de61acfb9371dec3463"
+        },
+        "type": "plan",
+        "name": "Starter Plan",
+        "key": "starter",
+        "price": 99.99
+      },
+      {
+        "quantity": 1,
+        "_id": {
+          "$oid": "68961de61acfb9371dec3464"
+        },
+        "type": "addon",
+        "name": "Phone Number Integration",
+        "key": "phone_integration",
+        "price": 199
+      }
+    ],
+    "subtotal": 298.99,
+    "finalAmount": 248.99,
+    "couponCode": "WELCOME50",
+    "amount": 248.99,
+    "productName": "Starter Plan",
+    "plan": "starter",
+    "metadata": {
+      "customerEmail": "user0@gmail.com",
+      "customerName": "user0"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T15:55:18.137Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T15:55:18.137Z"
+    },
+    "__v": 0
+  },
+
+  {
+    "_id": {
+      "$oid": "6ab06fc14e93c67cc34bf1a2"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "69b1d3915a1a2a2a63fc127e"
+    },
+    "stripeCustomerId": "cus_U89sK9dE2ZPlJK",
+    "stripeSubscriptionId": "sub_1T9tZh1A9XK1lHGddTPMiWkf",
+    "amount": 9.95,
+    "finalAmount": 9.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-09-20T23:44:01.601Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UEbHG1A9XK1lHGdUkmwQVaM",
+      "invoiceNumber": "46TFME9D-0007",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WRjVTc2ZpSTl5ZHhUSXBEYWNxV0lEODhoQVFNWEpRLDE4MDQ4ODY0MA0200IO2df2Yo/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WRjVTc2ZpSTl5ZHhUSXBEYWNxV0lEODhoQVFNWEpRLDE4MDQ4ODY0MA0200IO2df2Yo?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 5,
+      "nextPaymentAttempt": {
+        "$date": "2026-09-22T20:43:53Z"
+      },
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-09-20T23:44:01.602Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-20T23:44:01.602Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ab18a734e93c67cc34bf35e"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "6a5e85923609200ce15e2a1e"
+    },
+    "stripeCustomerId": "cus_UvCeG3grTav5P1",
+    "stripeSubscriptionId": "sub_1U6Ab11A9XK1lHGdhbu8iGpF",
+    "amount": 19.95,
+    "finalAmount": 19.95,
+    "subtotal": 19.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-09-21T19:50:11.304Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UHYwy1A9XK1lHGdAtikZbYN",
+      "invoiceNumber": "HKORK6YY-0002",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MDU2MTAxMA02001eKZLKEZ/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MDU2MTAxMA02001eKZLKEZ?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 2,
+      "nextPaymentAttempt": {
+        "$date": "2026-09-22T19:50:04Z"
+      },
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-09-21T19:50:11.305Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T19:50:11.305Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ab2aaf64e93c67cc34bf462"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "6a60df803609200ce15e380c"
+    },
+    "stripeCustomerId": "cus_UvtiPgFJpQ2cWG",
+    "stripeSubscriptionId": "sub_1Tw1vd1A9XK1lHGdLAxwpsRh",
+    "amount": 19.95,
+    "finalAmount": 19.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-09-22T16:21:10.651Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UIVUa1A9XK1lHGdJ0zmoqFa",
+      "invoiceNumber": "QJ9PNDJZ-0003",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSjdrb0JqZk5Uc0w1WmhTYzBLNXo1cHNEUXpxaTFJLDE4MDYzNDg2OQ0200YIFTfIzd/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSjdrb0JqZk5Uc0w1WmhTYzBLNXo1cHNEUXpxaTFJLDE4MDYzNDg2OQ0200YIFTfIzd?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 1,
+      "nextPaymentAttempt": {
+        "$date": "2026-09-25T07:21:04Z"
+      },
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-09-22T16:21:10.652Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T16:21:10.652Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ab2dbf54e93c67cc34bf4e9"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "6a5e85923609200ce15e2a1e"
+    },
+    "stripeCustomerId": "cus_UvCeG3grTav5P1",
+    "stripeSubscriptionId": "sub_1U6Ab11A9XK1lHGdhbu8iGpF",
+    "amount": 19.95,
+    "finalAmount": 19.95,
+    "subtotal": 19.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-09-22T19:50:13.669Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UHYwy1A9XK1lHGdAtikZbYN",
+      "invoiceNumber": "HKORK6YY-0002",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MDY0NzQxMg0200ARWzo1ht/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MDY0NzQxMg0200ARWzo1ht?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 3,
+      "nextPaymentAttempt": {
+        "$date": "2026-09-25T15:50:07Z"
+      },
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-09-22T19:50:13.670Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T19:50:13.670Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac1456a0aa6146912b751c7"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": "invoice_in_1UMWTF1A9XK1lHGdZXVMRvyX",
+    "discountAmount": 90,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "69a7164bbf68ce2732d2d6fc"
+    },
+    "stripeCustomerId": "cus_U56h6eHjxQYVwZ",
+    "stripeSubscriptionId": "sub_1T6wTp1A9XK1lHGd4jR6WuGU",
+    "amount": 9.95,
+    "finalAmount": 9.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-03T18:11:47Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UMWTF1A9XK1lHGdZXVMRvyX",
+      "invoiceNumber": "HH88EFMC-0008",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTkgxZGhObVczZzBLZzdWZjZ4NkpvN0Y0MkI4dUJ3LDE4MTU5MTkxMw02006d7FoNJ7/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTkgxZGhObVczZzBLZzdWZjZ4NkpvN0Y0MkI4dUJ3LDE4MTU5MTkxMw02006d7FoNJ7?s=ap",
+      "billingReason": "subscription_cycle",
+      "isRecurring": true,
+      "isRenewal": true
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-03T18:11:54.180Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-03T18:11:54.180Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac197bb0aa6146912b751fe"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": "invoice_in_1UMbx91A9XK1lHGdUUpnCYkM",
+    "discountAmount": 70.1,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "69a76897bf68ce2732d2f685"
+    },
+    "stripeCustomerId": "cus_U5CMGloooDo8bE",
+    "stripeSubscriptionId": "sub_1TtDqA1A9XK1lHGd7TPkWIP8",
+    "amount": 29.85,
+    "finalAmount": 29.85,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-04T00:03:00Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UMbx91A9XK1lHGdUUpnCYkM",
+      "invoiceNumber": "FKWQFQQH-0007",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTk1nVlQ0WE9BaXV2dzlTUUJsYVJ2T1JEVGVkVDJ1LDE4MTYxMjk4Ng0200Sd8GbWVw/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTk1nVlQ0WE9BaXV2dzlTUUJsYVJ2T1JEVGVkVDJ1LDE4MTYxMjk4Ng0200Sd8GbWVw?s=ap",
+      "billingReason": "subscription_cycle",
+      "isRecurring": true,
+      "isRenewal": true
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-04T00:03:07.572Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-04T00:03:07.572Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac1b0e00aa6146912b7521c"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "6a5e85923609200ce15e2a1e"
+    },
+    "stripeCustomerId": "cus_UvCeG3grTav5P1",
+    "stripeSubscriptionId": "sub_1U6Ab11A9XK1lHGdhbu8iGpF",
+    "amount": 19.95,
+    "finalAmount": 19.95,
+    "subtotal": 19.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-04T01:50:24.914Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UHYwy1A9XK1lHGdAtikZbYN",
+      "invoiceNumber": "HKORK6YY-0002",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MTYxOTQyMw0200cL9luQBh/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSTlGaHRzY0xMSU9Ra3ZpUk5FSjVvOWlhN05JbjlzLDE4MTYxOTQyMw0200cL9luQBh?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 9,
+      "nextPaymentAttempt": null,
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-04T01:50:24.915Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-04T01:50:24.915Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac279620aa6146912b7523c"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": "invoice_in_1UMqyc1A9XK1lHGd7ruWzzTZ",
+    "discountAmount": 90,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "completed",
+    "userId": {
+      "$oid": "69f8b591f0de00208465f32c"
+    },
+    "stripeCustomerId": "cus_USIeJxMyVclqyw",
+    "stripeSubscriptionId": "sub_1TTO371A9XK1lHGdA1MnEfrW",
+    "amount": 9.95,
+    "finalAmount": 9.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-04T16:05:47Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UMqyc1A9XK1lHGd7ruWzzTZ",
+      "invoiceNumber": "EWMPCVDV-0006",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTmNEODlndDNHaWM0b3Y1WUV3dHdUS0lqMW5tUWhpLDE4MTY3MDc1Mw0200G9Y4gTZg/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WTmNEODlndDNHaWM0b3Y1WUV3dHdUS0lqMW5tUWhpLDE4MTY3MDc1Mw0200G9Y4gTZg?s=ap",
+      "billingReason": "subscription_cycle",
+      "isRecurring": true,
+      "isRenewal": true
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-04T16:05:54.483Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-04T16:05:54.483Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac5202f0aa6146912b754bc"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "6a60df803609200ce15e380c"
+    },
+    "stripeCustomerId": "cus_UvtiPgFJpQ2cWG",
+    "stripeSubscriptionId": "sub_1Tw1vd1A9XK1lHGdLAxwpsRh",
+    "amount": 19.95,
+    "finalAmount": 19.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-06T16:22:07.027Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UIVUa1A9XK1lHGdJ0zmoqFa",
+      "invoiceNumber": "QJ9PNDJZ-0003",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSjdrb0JqZk5Uc0w1WmhTYzBLNXo1cHNEUXpxaTFJLDE4MTg0NDUyNQ0200CAXqQOhy/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WSjdrb0JqZk5Uc0w1WmhTYzBLNXo1cHNEUXpxaTFJLDE4MTg0NDUyNQ0200CAXqQOhy?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 9,
+      "nextPaymentAttempt": null,
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-06T16:22:07.028Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-06T16:22:07.028Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac6d0b50aa6146912b757e8"
+    },
+    "stripeSessionId": null,
+    "stripePaymentIntentId": null,
+    "discountAmount": 0,
+    "currency": "usd",
+    "couponDiscount": 0,
+    "status": "failed",
+    "userId": {
+      "$oid": "69d57ee9eef90e52a4ecb472"
+    },
+    "stripeCustomerId": "cus_UIHlHdpeL6G2xl",
+    "stripeSubscriptionId": "sub_1TUC1D1A9XK1lHGd8aWBpDtn",
+    "amount": 9.95,
+    "finalAmount": 9.95,
+    "subtotal": 99.95,
+    "productName": "business_number",
+    "plan": "business_number",
+    "paymentDate": {
+      "$date": "2026-10-07T23:07:33.521Z"
+    },
+    "metadata": {
+      "invoiceId": "in_1UO2zD1A9XK1lHGdrLlweOV8",
+      "invoiceNumber": "ARNKA8ZD-0006",
+      "invoicePdf": "https://pay.stripe.com/invoice/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WT3Fnc3RlQllIT0xmUWRIMzFmZ3VNaWVLRld6TUVnLDE4MTk1NTI1Mg0200B1aMYKiw/pdf?s=ap",
+      "invoiceUrl": "https://invoice.stripe.com/i/acct_1Rno8p1A9XK1lHGd/live_YWNjdF8xUm5vOHAxQTlYSzFsSEdkLF9WT3Fnc3RlQllIT0xmUWRIMzFmZ3VNaWVLRld6TUVnLDE4MTk1NTI1Mg0200B1aMYKiw?s=ap",
+      "billingReason": "subscription_cycle",
+      "attemptCount": 1,
+      "nextPaymentAttempt": {
+        "$date": "2026-10-10T14:07:28Z"
+      },
+      "failureReason": "Payment failed"
+    },
+    "items": [],
+    "createdAt": {
+      "$date": "2026-10-07T23:07:33.522Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-07T23:07:33.522Z"
+    },
+    "__v": 0
+  }
+]
