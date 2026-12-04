@@ -192,9 +192,8 @@ export function SourceShowcaseClient({
             If you want the full or complete source code, please contact with
             me.
           </p>
-          <div className="flex flex-col gap-2 sm:items-end">
+          <div>
             <a className={buttonClassName({ size: "md" })} href={accessCallToAction.href}>{accessContact.email}</a>
-            <a className="text-sm font-semibold text-coral-700 hover:text-coral-900" href={accessContact.phoneHref}>{accessContact.phone}</a>
           </div>
         </div>
       </Container>
