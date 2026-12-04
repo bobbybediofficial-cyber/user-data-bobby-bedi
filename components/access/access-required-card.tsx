@@ -20,9 +20,8 @@ export function AccessRequiredCard({ className, kind }: AccessRequiredCardProps)
           <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-muted">{copy.description} {accessCallToAction.description}</p>
           {accessContact.isPlaceholder ? <p className="mt-3 text-xs font-semibold text-coral-800">{accessContact.notice}</p> : null}
         </div>
-        <div className="flex flex-col gap-2 lg:items-end">
+        <div>
           <a className={buttonClassName({ size: "lg" })} href={accessCallToAction.href}>{copy.ctaLabel}</a>
-          <a className="text-sm font-semibold text-coral-800 hover:text-coral-950" href={accessContact.phoneHref}>{accessContact.phone}</a>
         </div>
       </div>
     </Card>
