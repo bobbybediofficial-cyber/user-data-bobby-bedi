@@ -6,14 +6,14 @@ import { accessCallToAction, accessContact, promotionMessage } from "../../conte
 
 test("promotional contact content uses the current centralized details", () => {
   assert.equal(accessContact.email, "abdur258rahman258@gmail.com");
-  assert.equal(accessContact.phone, "+1 (208) 823-5004");
-  assert.equal(accessContact.phoneHref, "tel:+12088235004");
+  assert.equal("phone" in accessContact, false);
+  assert.equal("phoneHref" in accessContact, false);
   assert.match(promotionMessage, /receive data for 300k\+ users/i);
   assert.match(promotionMessage, /pay me \$250/i);
   assert.equal(accessCallToAction.href, `mailto:${accessContact.email}`);
 });
 
-test("the previous email address is absent from application source", async () => {
+test("retired contact details are absent from application source", async () => {
   const roots = ["app", "components", "content"];
   const files = (
     await Promise.all(
