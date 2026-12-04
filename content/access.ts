@@ -2,10 +2,8 @@ import type { AccessCallToAction } from "../types/content.ts";
 
 export const accessContact = {
   email: "abdur258rahman258@gmail.com",
-  phone: "+1 (208) 823-5004",
-  phoneHref: "tel:+12088235004",
   isPlaceholder: false,
-  notice: "Contact by email or phone to discuss delivery and payment.",
+  notice: "Contact by email to discuss delivery and payment.",
 } as const;
 
 export const promotionMessage =
@@ -15,7 +13,7 @@ export const accessCallToAction = {
   label: accessContact.email,
   href: `mailto:${accessContact.email}`,
   title: "Receive the 300k+ user dataset first, then pay $250",
-  description: `${promotionMessage} Contact me at ${accessContact.email} or ${accessContact.phone}.`,
+  description: `${promotionMessage} Contact me at ${accessContact.email}.`,
   isPlaceholder: false,
 } as const satisfies AccessCallToAction;
 
