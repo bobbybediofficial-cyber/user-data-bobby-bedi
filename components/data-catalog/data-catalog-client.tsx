@@ -157,7 +157,6 @@ export function DataCatalogClient({
               </div>
               <div className="m-7 mt-0 flex flex-col gap-2 sm:m-9 sm:mt-0 lg:mt-9">
                 <a className="min-h-12 rounded-control border border-white/20 bg-white px-6 py-3 text-center font-semibold text-navy-950 transition-transform hover:-translate-y-0.5 hover:bg-coral-50" href={`mailto:${accessContact.email}`}>{accessContact.email}</a>
-                <a className="text-center text-sm font-semibold text-gold-300 hover:text-white" href={accessContact.phoneHref}>{accessContact.phone}</a>
               </div>
             </div>
           </Card>
