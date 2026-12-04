@@ -38,7 +38,6 @@ export function SiteFooter() {
             <a className={buttonClassName({ className: "mt-6", size: "sm", variant: "inverse" })} href={accessCallToAction.href}>
               {accessCallToAction.label}
             </a>
-            <a className="mt-3 block text-sm font-semibold text-gold-300 hover:text-white" href={accessContact.phoneHref}>{accessContact.phone}</a>
             {accessContact.isPlaceholder ? <p className="mt-3 text-xs text-navy-300">Placeholder contact — no checkout or transaction occurs here.</p> : null}
           </div>
         </div>
