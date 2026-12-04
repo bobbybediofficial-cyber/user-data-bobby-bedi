@@ -11,10 +11,8 @@ export function PromotionBar() {
         <p className="text-[0.69rem] font-semibold leading-4 sm:text-xs md:text-sm">
           {promotionMessage}
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-x-2 text-[0.69rem] font-bold leading-4 text-gold-300 sm:text-xs md:text-sm">
+        <div className="text-[0.69rem] font-bold leading-4 text-gold-300 sm:text-xs md:text-sm">
           <a className="hover:text-white" href={`mailto:${accessContact.email}`}>{accessContact.email}</a>
-          <span aria-hidden="true" className="text-navy-400">|</span>
-          <a className="whitespace-nowrap hover:text-white" href={accessContact.phoneHref}>{accessContact.phone}</a>
         </div>
       </Container>
     </div>
